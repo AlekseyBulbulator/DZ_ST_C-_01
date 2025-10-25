@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DZ_ST_C++_01/DZ_ST_C++_01.vcxproj" />
+</Solution>
